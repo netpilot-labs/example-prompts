@@ -58,6 +58,7 @@ Both prompts ran as written on 2026-11-28, about 34 minutes in one chat.
 
 - [Run it yourself: the lab files](https://github.com/netpilot-labs/network-labs/tree/main/multi-vendor/cisco-to-arista-distribution-swap), both labs with the configs from this run
 - [NetPilot blog: Cisco to Arista migration, proved in a lab](https://www.netpilot.io/blog/cisco-to-arista-migration-lab)
+- [Watch the run](https://www.youtube.com/watch?v=0S3L_3ZcMG8)
 - [NetPilot: Network migration lab](https://www.netpilot.io/network-migration-lab)
 - [Related: Vendor Migration Rehearsal](vendor-migration-rehearsal.md), the full translate, diff, failover and go or no-go workflow
 - [Related: Cisco to Aruba AOS-CX Migration](cisco-to-aruba-aos-cx-migration.md), the campus core variant
