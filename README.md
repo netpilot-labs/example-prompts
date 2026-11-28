@@ -114,7 +114,7 @@ Test changes safely before pushing to production. Start with the **workflow prom
 - [OSPF Area Redesign Migration](change-validation/ospf-area-redesign.md) ⭐⭐⭐
 - [Data Center VLAN Migration](change-validation/data-center-vlan-migration.md) ⭐⭐⭐
 - [OTV-to-EVPN DCI Migration](change-validation/otv-to-evpn-migration.md) ⭐⭐⭐
-- [Vendor Migration: Cisco IOS to Arista EOS](change-validation/vendor-migration-cisco-to-arista.md) ⭐⭐⭐
+- [Cisco to Arista Migration: Prove the Swap Before the Order](change-validation/vendor-migration-cisco-to-arista.md) ⭐⭐⭐
 - [Vendor Migration Rehearsal: Translate, Diff-Validate, Failover-Test, Go/No-Go](change-validation/vendor-migration-rehearsal.md) ⭐⭐⭐
 - [Cisco to Aruba AOS-CX Migration: VSX Core Rehearsal (BYOI)](change-validation/cisco-to-aruba-aos-cx-migration.md) ⭐⭐⭐
 - [Router Swap Flood Rehearsal: a New Juniper Router Floods a Legacy Cisco OSPF Core](change-validation/router-swap-flood-rehearsal.md) ⭐⭐⭐
