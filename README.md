@@ -98,6 +98,7 @@ Where vendors must talk to each other.
 
 - [Cisco + Arista EVPN-VXLAN Interop](multi-vendor/cisco-arista-evpn-vxlan-interop.md) ⭐⭐⭐
 - [Cisco + Juniper MPLS L3VPN Interop](multi-vendor/cisco-juniper-mpls-l3vpn.md) ⭐⭐⭐
+- [SRv6 Core Design Check: Cisco XRd and Juniper vJunos PEs over a Nokia Core](multi-vendor/srv6-core-design-check.md) ⭐⭐⭐
 - [EVPN-VXLAN Fabric Design Check: Arista and Nokia Leaves, a Cisco WAN Edge](multi-vendor/evpn-vxlan-fabric-design-check.md) ⭐⭐⭐
 - [Dual-ISP BGP Edge Failover Test: a Cisco and a Juniper Edge](multi-vendor/dual-isp-bgp-edge-failover-test.md) ⭐⭐⭐
 - [Juniper + Nokia IS-IS Interop](multi-vendor/juniper-nokia-isis.md) ⭐⭐⭐

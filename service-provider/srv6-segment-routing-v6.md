@@ -49,6 +49,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - [Related: Segment Routing MPLS](segment-routing-mpls.md)
 - [Related: FRR SRv6 L3VPN Lab](frr-srv6-mpls.md)
 - [Related: MPLS Traffic Engineering (SR-TE)](mpls-traffic-engineering.md)
+- [Related: SRv6 core design check on Cisco XRd, Juniper vJunos and Nokia SR Linux](../multi-vendor/srv6-core-design-check.md)
 
 ## Try It
 
