@@ -58,6 +58,8 @@ The second prompt added IPv6 and OSPFv3 and proved all three faults again in abo
 ## Related Resources
 
 - [Run it yourself: the lab files, the fault files, the checks and the answer key](https://github.com/netpilot-labs/network-labs/tree/main/multi-vendor/course-lab-planted-faults-cisco-arista)
+- [Watch the run](https://www.youtube.com/watch?v=uZ4NeeqMeuk)
+- [The tutorial: Troubleshooting Course Labs: 3 Planted Faults, Each Proved](https://www.netpilot.io/blog/troubleshooting-course-labs-planted-faults)
 - [NetPilot for training providers](https://www.netpilot.io/for-training-providers)
 - [Network Engineer Interview Lab: 3 OSPF and BGP Faults on Real Cisco IOS](network-engineer-interview-lab.md)
 - [Cisco IOS OSPF MTU Mismatch Lab: Neighbors Stuck in EXSTART](cisco-ios-ospf-mtu-mismatch.md)
