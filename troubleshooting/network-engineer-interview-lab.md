@@ -22,7 +22,7 @@ Then, after the candidate is done:
 
 ## What Came Back
 
-On a recorded run the build took 9 min 44 s. The agent planted the three faults, fixed each one live to prove it, then redeployed the broken version. On its first try fault 3 had no effect, so it changed the BGP metrics and proved it again. It wrote an answer key with a brief to read aloud, the symptoms, the commands, the fixes and a scoring guide.
+On a recorded run the build took minutes. The agent planted the three faults, fixed each one live to prove it, then redeployed the broken version. On its first try fault 3 had no effect, so it changed the BGP metrics and proved it again. It wrote an answer key with a brief to read aloud, the symptoms, the commands, the fixes and a scoring guide.
 
 The faults, as planted on that run:
 

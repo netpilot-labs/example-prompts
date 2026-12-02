@@ -29,7 +29,7 @@ On our run, recorded on 2026-11-28:
 - The VPN answered 10/10 each way between the sites, each PE carrying the other vendor's SRv6 service SID.
 - With the primary link PE1 to C1 shut on both ends, the VPN moved to the backup path through C2 in 0.61 s (2 of 167 probes lost at 5 a second), with the same SRv6 SIDs.
 
-The design, the checks and the failure test took about half an hour, and every result is a show command you can run yourself on the device.
+The design, the checks and the failure test took minutes, and every result is a show command you can run yourself on the device.
 
 ## Run It Yourself
 

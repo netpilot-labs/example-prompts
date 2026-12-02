@@ -22,13 +22,13 @@ Then, when the blueprint changes:
 
 ## What Came Back
 
-On a recorded run the first prompt took about 18 minutes: the lab built, the three faults planted and proved, the package saved. Each fault went through the same proof on the routers' own CLI: clean lab healthy, fault applied with the symptom a student sees, the reference fix, healthy again.
+On a recorded run the first prompt took minutes: the lab built, the three faults planted and proved, the package saved. Each fault went through the same proof on the routers' own CLI: clean lab healthy, fault applied with the symptom a student sees, the reference fix, healthy again.
 
 1. Easy, on the Arista R2: its link to R1 moves into OSPF area 0.0.0.1. R1 has no OSPF neighbor, and `show ip route 0.0.0.0` returns `% Network not in table`.
 2. Medium, on the Cisco EDGE: the BGP `network` statement loses its mask. The session stays Established, and EDGE advertises `Total number of prefixes 0`.
 3. Hard, across the two vendors: R2 falls back to OSPF network type broadcast while EDGE stays point-to-point. Every neighbor reads `FULL`, yet EDGE has no OSPF routes.
 
-The second prompt added IPv6 and OSPFv3 and proved all three faults again in about 13 minutes. The fault files only touch IPv4, so every IPv6 check passed in every phase: a new clue for the student, IPv4 broken and IPv6 working.
+The second prompt added IPv6 and OSPFv3 and proved all three faults again in minutes. The fault files only touch IPv4, so every IPv6 check passed in every phase: a new clue for the student, IPv4 broken and IPv6 working.
 
 ## Concepts Demonstrated
 

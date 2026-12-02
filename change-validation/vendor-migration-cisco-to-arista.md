@@ -30,7 +30,7 @@ When it reports the baseline, send the second one in the same chat:
 
 ## What the Recorded Run Showed
 
-Both prompts ran as written on 2026-11-28, about 34 minutes in one chat.
+Both prompts ran as written on 2026-11-28 in one chat and took minutes.
 
 - The Cisco baseline passed 6 of 6 after the agent caught a Cisco catch: the IOL-L2 image dropped `spanning-tree portfast edge` without a word, which turned a 10 second failover into 36. Fixed, the failover took 10.81 s
 - After the swap, Arista passed 5 of 6. Failover got faster, 4.56 s, with VRRP taking over in about 2 s

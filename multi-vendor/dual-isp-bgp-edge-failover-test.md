@@ -39,7 +39,7 @@ The follow-up:
 - It caught one interop detail on the way: Cisco IOL's BFD echo mode is on by default and slowed the packets the FRR peer relies on, so ISP A would have taken 3 s to notice the failure instead of 0.9 s. It set `no bfd echo` on that port.
 - The same failure took 1.24 s (5 of 695 probes): ISP A dropped the session 0.78 s after the cut, the Cisco edge 0.91 s after, and the first reply over ISP B came 0.5 s later. Failback lost 0 of 177.
 
-The design, both tests and the fix took under an hour, and every result is a show command you can run yourself on the device.
+The design, both tests and the fix took minutes, and every result is a show command you can run yourself on the device.
 
 ## Run It Yourself
 
