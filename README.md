@@ -110,6 +110,7 @@ Test changes safely before pushing to production. Start with the **workflow prom
 - [**Change Validation Workflow** (mirror, snapshot, apply, diff)](change-validation/change-validation-workflow.md) ⭐⭐⭐
 - [Firewall Rule Deployment Test](change-validation/firewall-rule-deployment.md) ⭐⭐
 - [Firmware Upgrade Failover Test](change-validation/firmware-upgrade-failover.md) ⭐⭐
+- [Validate a Cisco BGP Change on Your Team's Shared Lab Before the Window](change-validation/validate-a-change-on-the-team-lab.md) ⭐⭐
 - [BGP Policy Change Validation](change-validation/bgp-policy-change.md) ⭐⭐⭐
 - [OSPF Area Redesign Migration](change-validation/ospf-area-redesign.md) ⭐⭐⭐
 - [Data Center VLAN Migration](change-validation/data-center-vlan-migration.md) ⭐⭐⭐
