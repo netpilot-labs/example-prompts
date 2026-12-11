@@ -101,6 +101,7 @@ Where vendors must talk to each other.
 - [SRv6 Core Design Check: Cisco XRd and Juniper vJunos PEs over a Nokia Core](multi-vendor/srv6-core-design-check.md) ⭐⭐⭐
 - [EVPN-VXLAN Fabric Design Check: Arista and Nokia Leaves, a Cisco WAN Edge](multi-vendor/evpn-vxlan-fabric-design-check.md) ⭐⭐⭐
 - [Dual-ISP BGP Edge Failover Test: a Cisco and a Juniper Edge](multi-vendor/dual-isp-bgp-edge-failover-test.md) ⭐⭐⭐
+- [Juniper Provider Change Rehearsal: a Junos Edge and an Arista Fabric](multi-vendor/juniper-provider-change-rehearsal.md) ⭐⭐⭐
 - [Juniper + Nokia IS-IS Interop](multi-vendor/juniper-nokia-isis.md) ⭐⭐⭐
 - [All-Vendors OSPF Area 0 (5-vendor)](multi-vendor/all-vendors-ospf-area-0.md) ⭐⭐⭐ · [from ChatGPT, three vendors](multi-vendor/all-vendors-ospf-area-0.md#from-chatgpt)
 
