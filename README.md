@@ -27,6 +27,18 @@ The tested lab files (topology and configs) for many of these prompts are in [ne
 
 **Vendors supported:** Cisco IOL · Juniper cRPD and vJunos · Arista cEOS · Nokia SR Linux · Palo Alto PAN-OS · Fortinet FortiGate · SONiC · FRR · MikroTik RouterOS
 
+## Find a prompt by task
+
+The jobs engineers ask about, each with a prompt that does it on real network operating systems:
+
+- **Rehearse a network migration before the cutover:** [Cisco to Arista](change-validation/vendor-migration-cisco-to-arista.md) · [any vendor swap, with a go or no-go](change-validation/vendor-migration-rehearsal.md) · [Cisco to Aruba AOS-CX](change-validation/cisco-to-aruba-aos-cx-migration.md) · [a router swap](change-validation/router-swap-flood-rehearsal.md)
+- **Test a network change before production:** [the change validation workflow](change-validation/change-validation-workflow.md) · [a BGP policy change](change-validation/bgp-policy-change.md) · [a Cisco BGP change on a team lab](change-validation/validate-a-change-on-the-team-lab.md) · [a Juniper edge change beside an Arista fabric](multi-vendor/juniper-provider-change-rehearsal.md)
+- **Validate a network design before you build or buy:** [an EVPN-VXLAN fabric](multi-vendor/evpn-vxlan-fabric-design-check.md) · [dual-ISP BGP failover](multi-vendor/dual-isp-bgp-edge-failover-test.md) · [an SRv6 core](multi-vendor/srv6-core-design-check.md) · [a SONiC fabric with a spine down](poc/design-validation-spine-failure.md)
+- **Reproduce and fix a network fault:** [OSPF stuck in EXSTART](troubleshooting/cisco-ios-ospf-mtu-mismatch.md) · [three planted OSPF and BGP faults](troubleshooting/network-engineer-interview-lab.md) · [a troubleshooting course lab](troubleshooting/course-lab-planted-faults-cisco-arista.md)
+- **Build a customer demo or proof of concept lab:** [a lab matched to the customer's network](poc/customer-matched-demo-lab.md)
+- **Practise a vendor CLI or a certification:** [Juniper vJunos](routing/juniper-vjunos-ospf-two-routers.md) · [MikroTik RouterOS](routing/mikrotik-routeros-practice-lab.md) · [multi-area OSPF on Cisco](routing/ospf-multi-area-with-abr.md)
+- **A GNS3 or EVE-NG alternative in the cloud:** every prompt here builds its lab in the browser, with no emulator to install and no lab server to run. Start with [Cisco, Arista and Junos in OSPF area 0](multi-vendor/all-vendors-ospf-area-0.md#from-chatgpt).
+
 ## How to use
 
 1. Browse the categories below
