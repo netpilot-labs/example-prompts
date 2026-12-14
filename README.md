@@ -74,6 +74,7 @@ Foundational and advanced routing protocol labs.
 Modern leaf-spine, EVPN-VXLAN, and AI workload fabrics.
 
 - [Clos Fabric with BGP Underlay (L3-Only)](data-center/clos-fabric-bgp-underlay.md) ⭐⭐
+- [Cisco Nexus VXLAN EVPN Fabric on Nexus 9000v](data-center/cisco-nexus-vxlan-evpn-fabric.md) ⭐⭐
 - [Juniper EVPN-VXLAN Spine-Leaf on vJunos](data-center/juniper-evpn-vxlan-vjunos.md) ⭐⭐
 - [Arista MLAG Pair with VARP: Dual-Homed Host and Failover](data-center/arista-mlag-varp-pair.md) ⭐⭐
 - [SONiC Leaf-Spine with eBGP and ECMP](data-center/sonic-bgp-leaf-spine-ecmp.md) ⭐⭐
