@@ -32,7 +32,7 @@ The tested lab files (topology and configs) for many of these prompts are in [ne
 The jobs engineers ask about, each with a prompt that does it on real network operating systems:
 
 - **Rehearse a network migration before the cutover:** [Cisco to Arista](change-validation/vendor-migration-cisco-to-arista.md) · [any vendor swap, with a go or no-go](change-validation/vendor-migration-rehearsal.md) · [Cisco to Aruba AOS-CX](change-validation/cisco-to-aruba-aos-cx-migration.md) · [a router swap](change-validation/router-swap-flood-rehearsal.md)
-- **Test a network change before production:** [the change validation workflow](change-validation/change-validation-workflow.md) · [a BGP policy change](change-validation/bgp-policy-change.md) · [a Cisco BGP change on a team lab](change-validation/validate-a-change-on-the-team-lab.md) · [a Juniper edge change beside an Arista fabric](multi-vendor/juniper-provider-change-rehearsal.md) · [an IOS XR core change with a Nexus edge, from the running configs](multi-vendor/ios-xr-nexus-change-rehearsal.md)
+- **Test a network change before production:** [the change validation workflow](change-validation/change-validation-workflow.md) · [a BGP policy change](change-validation/bgp-policy-change.md) · [a Cisco BGP change on a team lab](change-validation/validate-a-change-on-the-team-lab.md) · [a Juniper edge change beside an Arista fabric](multi-vendor/juniper-provider-change-rehearsal.md) · [an IOS XR core change with a Nexus edge, from the running configs](multi-vendor/ios-xr-nexus-change-rehearsal.md) · [a health check that missed an outage like Azure's](change-validation/azure-outage-health-check.md)
 - **Validate a network design before you build or buy:** [an EVPN-VXLAN fabric](multi-vendor/evpn-vxlan-fabric-design-check.md) · [dual-ISP BGP failover](multi-vendor/dual-isp-bgp-edge-failover-test.md) · [an SRv6 core](multi-vendor/srv6-core-design-check.md) · [a SONiC fabric with a spine down](poc/design-validation-spine-failure.md)
 - **Reproduce and fix a network fault:** [OSPF stuck in EXSTART](troubleshooting/cisco-ios-ospf-mtu-mismatch.md) · [three planted OSPF and BGP faults](troubleshooting/network-engineer-interview-lab.md) · [a troubleshooting course lab](troubleshooting/course-lab-planted-faults-cisco-arista.md) · [a BGP fault from your configs](troubleshooting/reproduce-fault-from-configs.md)
 - **Build a customer demo or proof of concept lab:** [a lab matched to the customer's network](poc/customer-matched-demo-lab.md)
@@ -126,6 +126,7 @@ Test changes safely before pushing to production. Start with the **workflow prom
 - [Firewall Rule Deployment Test](change-validation/firewall-rule-deployment.md) ⭐⭐
 - [Firmware Upgrade Failover Test](change-validation/firmware-upgrade-failover.md) ⭐⭐
 - [Validate a Cisco BGP Change on Your Team's Shared Lab Before the Window](change-validation/validate-a-change-on-the-team-lab.md) ⭐⭐
+- [Azure Outage: Test the Cisco IP SLA Check That Never Fails Over](change-validation/azure-outage-health-check.md) ⭐⭐
 - [BGP Policy Change Validation](change-validation/bgp-policy-change.md) ⭐⭐⭐
 - [OSPF Area Redesign Migration](change-validation/ospf-area-redesign.md) ⭐⭐⭐
 - [Data Center VLAN Migration](change-validation/data-center-vlan-migration.md) ⭐⭐⭐
