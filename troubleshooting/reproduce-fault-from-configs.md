@@ -161,6 +161,7 @@ The second prompt applied the line with a soft refresh and ran the checks again:
 - [Run it yourself: the lab files and the fix](https://github.com/netpilot-labs/network-labs/tree/main/multi-vendor/bgp-next-hop-branch-fault)
 - [The tutorial: BGP troubleshooting, rebuild the broken network and prove the fix](https://www.netpilot.io/blog/bgp-troubleshooting-reproduce-the-fault)
 - [Reproduce a BGP issue before you open the vendor case](https://www.netpilot.io/solutions/reproduce-bgp-issue-vendor-case)
+- [Watch the run: Cisco BGP Is Up, but Half the Office Can't Reach the Branch](https://www.youtube.com/watch?v=AItJFVLxD3E)
 - [Network Engineer Interview Lab: 3 OSPF and BGP Faults on Real Cisco IOS](network-engineer-interview-lab.md)
 - [Cisco IOS OSPF MTU Mismatch Lab: Neighbors Stuck in EXSTART](cisco-ios-ospf-mtu-mismatch.md)
 - [RFC 4271, BGP-4, section 9.1.2 on next-hop resolution](https://www.rfc-editor.org/rfc/rfc4271#section-9.1.2)
