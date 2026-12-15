@@ -199,7 +199,7 @@ Have a prompt that worked great? [Open a PR](https://github.com/netpilot-labs/ex
 | **Blog tutorials** | [www.netpilot.io/blog](https://www.netpilot.io/blog) |
 | **Network Research Lab** | [www.netpilot.io/network-research-lab](https://www.netpilot.io/network-research-lab) |
 | **Tested lab files** | [github.com/netpilot-labs/network-labs](https://github.com/netpilot-labs/network-labs) |
-| **Cisco Packet Tracer labs** | [github.com/netpilot-labs/packet-tracer-labs](https://github.com/netpilot-labs/packet-tracer-labs): .pkt files, each checked in Packet Tracer 9.0.1, with the prompt that built it |
+| **CCNA Packet Tracer labs** | [github.com/netpilot-labs/ccna-packet-tracer-labs](https://github.com/netpilot-labs/ccna-packet-tracer-labs): free CCNA 200-301 labs as .pkt files, each checked in Packet Tracer 9.0.1, with the prompt that built it |
 | **Community discussions** | [github.com/netpilot-labs/community](https://github.com/netpilot-labs/community) |
 | **LinkedIn** | [Follow NetPilot](https://www.linkedin.com/company/netpilot): new prompts, lab breakdowns, product updates |
 | **Status** | [status.netpilot.io](https://status.netpilot.io) |
