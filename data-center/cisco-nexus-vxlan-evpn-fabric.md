@@ -46,6 +46,8 @@ Copy this into [NetPilot](https://app.netpilot.io/?vendor=cisco), or [open it wi
 ## Related Resources
 
 - [NetPilot Cisco Nexus lab page](https://www.netpilot.io/cisco-nexus-lab)
+- [Tutorial: Cisco Nexus VXLAN EVPN lab on real NX-OS](https://www.netpilot.io/blog/cisco-nexus-vxlan-evpn-lab)
+- [Video: this prompt run on real NX-OS](https://www.youtube.com/watch?v=PAyavaA6fs0)
 - [NetPilot blog: EVPN-VXLAN data center guide](https://www.netpilot.io/blog/evpn-vxlan-data-center-guide)
 - [Cisco Nexus 9000 Series NX-OS VXLAN Configuration Guide](https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/103x/configuration/vxlan/cisco-nexus-9000-series-nx-os-vxlan-configuration-guide-release-103x.html)
 - [RFC 8365: A Network Virtualization Overlay Solution Using EVPN](https://datatracker.ietf.org/doc/html/rfc8365)
