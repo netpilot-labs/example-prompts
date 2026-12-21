@@ -36,7 +36,7 @@ The jobs engineers ask about, each with a prompt that does it on real network op
 - **Test a network change before production:** [the change validation workflow](change-validation/change-validation-workflow.md) · [a BGP policy change](change-validation/bgp-policy-change.md) · [a Cisco BGP change on a team lab](change-validation/validate-a-change-on-the-team-lab.md) · [a Juniper edge change beside an Arista fabric](multi-vendor/juniper-provider-change-rehearsal.md) · [an IOS XR core change with a Nexus edge, from the running configs](multi-vendor/ios-xr-nexus-change-rehearsal.md) · [a health check that missed an outage like Azure's](change-validation/azure-outage-health-check.md) · [DNS timeouts like the Azure outage's, at a Cisco branch](change-validation/azure-outage-dns-timeouts.md)
 - **Validate a network design before you build or buy:** [an EVPN-VXLAN fabric](multi-vendor/evpn-vxlan-fabric-design-check.md) · [dual-ISP BGP failover](multi-vendor/dual-isp-bgp-edge-failover-test.md) · [an SRv6 core](multi-vendor/srv6-core-design-check.md) · [a SONiC fabric with a spine down](poc/design-validation-spine-failure.md)
 - **Reproduce and fix a network fault:** [OSPF stuck in EXSTART](troubleshooting/cisco-ios-ospf-mtu-mismatch.md) · [three planted OSPF and BGP faults](troubleshooting/network-engineer-interview-lab.md) · [a troubleshooting course lab](troubleshooting/course-lab-planted-faults-cisco-arista.md) · [a BGP fault from your configs](troubleshooting/reproduce-fault-from-configs.md) · [IPv6 down, IPv4 up](troubleshooting/ipv6-fails-ipv4-works-acl-neighbor-discovery.md) · [ping works, the name does not](troubleshooting/dns-fails-ping-works-wrong-resolver.md)
-- **Build a customer demo or proof of concept lab:** [a lab matched to the customer's network](poc/customer-matched-demo-lab.md)
+- **Build a customer demo or proof of concept lab:** [a lab matched to the customer's network](poc/customer-matched-demo-lab.md) · [the prospect's Cisco network with your Arista switch in it](multi-vendor/poc-prospect-cisco-network-arista.md)
 - **Practise a vendor CLI or a certification:** [Juniper vJunos](routing/juniper-vjunos-ospf-two-routers.md) · [MikroTik RouterOS](routing/mikrotik-routeros-practice-lab.md) · [multi-area OSPF on Cisco](routing/ospf-multi-area-with-abr.md)
 - **A GNS3 or EVE-NG alternative in the cloud:** every prompt here builds its lab in the browser, with no emulator to install and no lab server to run. Start with [Cisco, Arista and Junos in OSPF area 0](multi-vendor/all-vendors-ospf-area-0.md#from-chatgpt).
 
@@ -110,6 +110,7 @@ Firewall zones, microsegmentation, zero-trust patterns.
 ### 🔀 Multi-Vendor Interop
 Where vendors must talk to each other.
 
+- [POC Lab: a Prospect's Cisco Network With Your Arista Switch in It](multi-vendor/poc-prospect-cisco-network-arista.md) ⭐⭐
 - [Cisco + Arista EVPN-VXLAN Interop](multi-vendor/cisco-arista-evpn-vxlan-interop.md) ⭐⭐⭐
 - [Cisco + Juniper MPLS L3VPN Interop](multi-vendor/cisco-juniper-mpls-l3vpn.md) ⭐⭐⭐
 - [SRv6 Core Design Check: Cisco XRd and Juniper vJunos PEs over a Nokia Core](multi-vendor/srv6-core-design-check.md) ⭐⭐⭐
@@ -118,7 +119,7 @@ Where vendors must talk to each other.
 - [IOS XR and Nexus Change Rehearsal: Paste the Running Configs](multi-vendor/ios-xr-nexus-change-rehearsal.md) ⭐⭐⭐
 - [Juniper Provider Change Rehearsal: a Junos Edge and an Arista Fabric](multi-vendor/juniper-provider-change-rehearsal.md) ⭐⭐⭐
 - [Juniper + Nokia IS-IS Interop](multi-vendor/juniper-nokia-isis.md) ⭐⭐⭐
-- [All-Vendors OSPF Area 0 (5-vendor)](multi-vendor/all-vendors-ospf-area-0.md) ⭐⭐⭐ · [from ChatGPT, three vendors](multi-vendor/all-vendors-ospf-area-0.md#from-chatgpt)
+- [All-Vendors OSPF Area 0](multi-vendor/all-vendors-ospf-area-0.md) ⭐⭐⭐ · [from ChatGPT, three vendors](multi-vendor/all-vendors-ospf-area-0.md#from-chatgpt)
 
 ### ✅ Change Validation
 Test changes safely before pushing to production. Start with the **workflow prompt**. It is the overarching pattern (mirror → snapshot → apply → diff) that every specific change type below applies.

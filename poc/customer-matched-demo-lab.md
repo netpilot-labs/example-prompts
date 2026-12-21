@@ -1,6 +1,6 @@
-# Customer-Matched POC Demo Lab — Mirror the Prospect's Network in 2 Minutes
+# Customer-Matched POC Demo Lab: Mirror the Prospect's Network in 2 Minutes
 
-Describe the prospect's environment in plain English, ship them a dedicated URL they can SSH into and drive themselves.
+Describe the prospect's environment in plain English, and get a working lab on real device CLIs to run in the meeting.
 
 ## The Prompt
 
@@ -14,15 +14,14 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - Pre-loaded production-realistic BGP policies (LOCAL_PREF, AS-path prepending, prefix-list filtering)
 - Customer-specific IP addressing (parameterize per prospect)
 - Linux endpoint with iperf3 + tcpdump for live data-plane demos
-- Dedicated cloud environment + shareable URL for prospect-driven exploration
+- A lab link that opens in a browser, with no account to create
 
 ## Concepts Demonstrated
 
-- **Customer-matching workflow** — describe prospect infra in plain English, AI builds matching topology in ~2 min
-- **Dedicated-env-per-demo pattern** — no shared-lab corruption, one isolated environment per customer
-- **Shareable URL for prospect hands-on** — flip demos from "watch me click" to "try it yourself"
-- **Agent-first with SSH escape hatch** — agent builds, you verify by hand; the prospect drives the lab during the call
-- **Vibe labbing register** — conversational, velocity-first lab building for sales-eng workflows
+- **Customer matching:** describe the prospect's network in plain English and the agent builds it in about 2 minutes
+- **One saved lab per customer:** redeploy it before each call, so every demo starts from the design you checked
+- **Prospect hands-on:** the lab link turns "watch me click" into "try it yourself". It opens your whole lab machine, so give it only to people in the meeting
+- **Agent first, CLI always there:** the agent builds and you verify by hand on each device
 
 ## Vendors Used
 
@@ -30,7 +29,7 @@ Cisco IOL, Juniper cRPD, Arista cEOS, Linux (iperf3 + tcpdump)
 
 ## Difficulty
 
-⭐⭐ Intermediate — assembly of proven building blocks, customized per prospect
+⭐⭐ Intermediate: assembly of proven building blocks, customized per prospect
 
 ## Variations to Try
 
@@ -43,15 +42,16 @@ Cisco IOL, Juniper cRPD, Arista cEOS, Linux (iperf3 + tcpdump)
 
 ## Why This Matters
 
-Prospects' attention windows close faster than traditional POC labs get built. A sales engineer who can ship a customer-matched lab same-day (instead of same-quarter) gets 3x more qualification demos into the pipeline — and prospects who SSH in and drive the lab themselves during the call convert 2-3x higher than passive-demo audiences. This prompt compresses the "build a customer-matched POC lab" step from weeks to a single copy-paste.
+Prospects lose interest faster than a traditional POC lab gets built. A sales engineer who brings the customer's own design to the next call, working, answers the architect's questions on the spot. This prompt turns that build from weeks into one copy-paste.
 
 ## Related Resources
 
-- [NetPilot Network POC Lab](https://www.netpilot.io/poc-network-lab) — dedicated landing page for this workflow
-- [Blog: Best POC Lab Platforms for Sales Engineers in 2026](https://www.netpilot.io/blog/best-poc-lab-platforms-2026) — tier-ranked comparison
-- [NetPilot For Network Software Vendors](https://www.netpilot.io/for-software-vendors) — vendor-specific vertical under the parent hub
-- [Blog: Stop Testing Network Changes in Production](https://www.netpilot.io/blog/network-change-validation-sandbox) — adjacent enterprise use case
-- [BGP Policy Change prompt](../change-validation/bgp-policy-change.md) — change-validation variant of the BGP policy scenario
+- [NetPilot Network POC Lab](https://www.netpilot.io/poc-network-lab), dedicated landing page for this workflow
+- [Blog: Best POC Lab Platforms for Sales Engineers in 2026](https://www.netpilot.io/blog/best-poc-lab-platforms-2026), tier-ranked comparison
+- [NetPilot For Network Software Vendors](https://www.netpilot.io/for-software-vendors), vendor-specific vertical under the parent hub
+- [Blog: Stop Testing Network Changes in Production](https://www.netpilot.io/blog/network-change-validation-sandbox), adjacent enterprise use case
+- [Prospect's Cisco network with your Arista switch in it](../multi-vendor/poc-prospect-cisco-network-arista.md), an OSPF core with a live failover
+- [BGP Policy Change prompt](../change-validation/bgp-policy-change.md), change-validation variant of the BGP policy scenario
 
 ## Try It
 
