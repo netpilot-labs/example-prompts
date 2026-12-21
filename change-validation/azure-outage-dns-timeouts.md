@@ -50,12 +50,8 @@ With one flaky resolver, 6 of 20 lookups failed, each after the PC's full 5.02 s
 
 ## Related Resources
 
-<!-- PUBLISH STEP (desk#612, stage 8): add the video line here once it is live:
 - [Video: Azure Outage: Why DNS Timed Out at the Branch (Cisco Fix)](https://youtu.be/sFBrvAycwN8)
--->
-<!-- PUBLISH STEP (desk#612, stage 8): add the post line here once it is live:
 - [Azure outage: why DNS timed out at the branch](https://www.netpilot.io/blog/azure-outage-dns-timeouts): the run, the outputs and the config lines
--->
 - Run it yourself: [azure-outage-dns-timeouts](https://github.com/netpilot-labs/network-labs/tree/main/cisco/azure-outage-dns-timeouts) in network-labs
 - [Azure Outage: Test the Cisco IP SLA Check That Never Fails Over](azure-outage-health-check.md)
 - [Ping Works, the Name Does Not: a DNS Resolver Fault on Linux](../troubleshooting/dns-fails-ping-works-wrong-resolver.md)
