@@ -84,6 +84,7 @@ Modern leaf-spine, EVPN-VXLAN, and AI workload fabrics.
 - [Leaf-Spine EVPN-VXLAN with Asymmetric IRB](data-center/leaf-spine-evpn-vxlan-asymmetric-irb.md) ⭐⭐⭐
 - [EVPN-VXLAN Multi-Site DCI](data-center/evpn-vxlan-multi-site-dci.md) ⭐⭐⭐
 - [Multi-Tenant VRFs with EVPN](data-center/multi-tenant-vrfs-evpn.md) ⭐⭐⭐
+- [GPU Cloud Site Network on Arista and SONiC: Test the Design Before You Cable It](data-center/ai-cloud-site-arista-sonic.md) ⭐⭐⭐
 - [AI Cluster RoCEv2 Fabric](data-center/ai-cluster-rocev2-fabric.md) ⭐⭐⭐
 
 ### 🌐 Service Provider
