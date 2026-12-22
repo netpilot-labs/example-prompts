@@ -39,7 +39,7 @@ Then make it hold:
 - RIPE ROAs gone, drop Invalid: every prefix NotFound, the /25 installed as best, PC1 reaches SRV-B 3 of 3: the Invalid route came back.
 - RIPE ROAs gone, strict: every upstream route filtered, PC1 0 of 3 with Destination Net Unreachable.
 - FRR re-marked the RPKI state when the cache changed but ran the inbound policy again only after `clear bgp ipv4 unicast * soft in`.
-- Backup cache: FRR refused a second cache at the same preference in a local probe on FRR 10.3.1, so the backup went in at preference 2 (the run's FRR was 10.7.1). In this lab the edge did not move to the backup by itself in more than 12 minutes after the first cache stopped. `rpki reset` moved it in 5 seconds or less, and the /25 was Invalid and filtered again.
+- Backup cache: FRR refused a second cache at the same preference in a local probe on FRR 10.3.1, so the backup went in at preference 2 (the run's FRR was 10.7.1). In this lab the edge did not move to the backup by itself in more than 12 minutes after the first cache stopped. `rpki reset` moved it in 5 seconds or less, and after a soft inbound refresh the /25 was Invalid and filtered again.
 
 The change ticket from the run:
 
@@ -53,7 +53,7 @@ exit
 no route-map RPKI-IN deny 15
 ```
 
-Cloudflare's advice after the outage, written with the RIPE NCC: keep accepting NotFound, run more than one validator, of different implementations, and stop carrying RPKI state in BGP communities.
+Cloudflare's advice after the outage, written with the RIPE NCC: keep accepting NotFound and stop carrying RPKI state in BGP communities. It adds that different validator software could help.
 
 ## Vendors Used
 
