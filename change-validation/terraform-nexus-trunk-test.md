@@ -72,6 +72,8 @@ Before the change both VLANs answered 5 of 5. The plan read `1 to add, 0 to chan
 ## Related Resources
 
 - Run it yourself: [terraform-nexus-trunk](https://github.com/netpilot-labs/network-labs/tree/main/cisco/terraform-nexus-trunk) in network-labs
+- [Terraform on Cisco Nexus: test the plan on a lab](https://www.netpilot.io/blog/test-terraform-network-changes?utm_source=github&utm_medium=organic&utm_campaign=2026-12-test-automation-before-production), the full run · [watch it from 2:42](https://www.youtube.com/watch?v=QhnODqxJXPA&t=162s)
+- [Network automation lab](https://www.netpilot.io/network-automation-lab?utm_source=github&utm_medium=organic&utm_campaign=2026-12-test-automation-before-production)
 - [Ansible Playbook Test: A VLAN Change on Cisco Trunks](ansible-playbook-vlan-trunk-test.md)
 - [Cisco Nexus VXLAN EVPN fabric](../data-center/cisco-nexus-vxlan-evpn-fabric.md)
 - [NetPilot Cisco Nexus lab](https://www.netpilot.io/cisco-nexus-lab)

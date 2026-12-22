@@ -79,6 +79,8 @@ Before the change, 20 of 20 pings answered. The dry run printed `changed` and no
 ## Related Resources
 
 - Run it yourself: [ansible-vlan-trunk-cisco-arista](https://github.com/netpilot-labs/network-labs/tree/main/multi-vendor/ansible-vlan-trunk-cisco-arista) in network-labs
+- [Test Ansible playbooks on Cisco before production](https://www.netpilot.io/blog/test-ansible-playbook-before-production?utm_source=github&utm_medium=organic&utm_campaign=2026-12-test-automation-before-production), the full run · [watch it](https://www.youtube.com/watch?v=QhnODqxJXPA)
+- [Network automation lab](https://www.netpilot.io/network-automation-lab?utm_source=github&utm_medium=organic&utm_campaign=2026-12-test-automation-before-production)
 - [Terraform Test on Cisco Nexus](terraform-nexus-trunk-test.md)
 - [Change Validation Workflow](change-validation-workflow.md)
 - [BGP Policy Change Validation](bgp-policy-change.md)
