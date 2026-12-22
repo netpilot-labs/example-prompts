@@ -20,7 +20,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 
 - **Customer matching:** describe the prospect's network in plain English and the agent builds it in about 2 minutes
 - **One saved lab per customer:** redeploy it before each call, so every demo starts from the design you checked
-- **Prospect hands-on:** the lab link turns "watch me click" into "try it yourself". It opens your whole lab machine, so give it only to people in the meeting
+- **Prospect hands-on:** the lab link turns "watch me click" into "try it yourself". Ask the agent for it: it opens that one lab for up to a day. Share it with people you trust, such as your prospect, and never send the link behind your own Lab tab
 - **Agent first, CLI always there:** the agent builds and you verify by hand on each device
 
 ## Vendors Used
