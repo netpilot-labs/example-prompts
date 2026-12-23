@@ -74,11 +74,9 @@ Cloudflare's advice after the outage, written with the RIPE NCC: keep accepting 
 
 ## Related Resources
 
+- [Video: RPKI Outage: When Invalid BGP Routes Came Back (FRR Lab)](https://youtu.be/NwQMC61Cyl0)
 - [RPKI outage: when Invalid BGP routes came back, rebuilt on FRR](https://www.netpilot.io/blog/rpki-outage-invalid-routes-came-back?utm_source=github&utm_medium=organic&utm_campaign=2026-12-news-rpki-outage): the run, the outputs and the config lines
 - Run it yourself: [rpki-outage-rov-policy](https://github.com/netpilot-labs/network-labs/tree/main/frr/rpki-outage-rov-policy) in network-labs
-<!-- PUBLISH STEP (desk#657, stage 8): add this line at the top of this list once the video is live, with its URL:
-- [Video: RPKI Outage: When Invalid BGP Routes Came Back (FRR Lab)](https://youtu.be/VIDEO_ID)
--->
 - [BGP Policy Change Validation](bgp-policy-change.md)
 - [Azure Outage: Test the Cisco IP SLA Check That Never Fails Over](azure-outage-health-check.md)
 - [Cloudflare and the RIPE NCC: BGP during the RPKI outage](https://blog.cloudflare.com/bgp-during-rpki-outage)
