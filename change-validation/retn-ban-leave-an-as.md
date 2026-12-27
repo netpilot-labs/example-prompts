@@ -82,6 +82,7 @@ It covers what your edge sends. The other side chooses how its replies come back
 
 ## Related Resources
 
+- [Video: RETN Ban: Your BGP Filter Did Not Block AS9002 (Cisco Lab)](https://youtu.be/NYkHLc4bprw)
 - [RETN ban: how to prove an AS is out of your BGP paths](https://www.netpilot.io/blog/retn-ban-as-path-filter-default-route?utm_source=github&utm_medium=organic&utm_campaign=2026-12-news-retn-ban): the run, the outputs and the config lines
 - Run it yourself: [retn-ban-leave-an-as](https://github.com/netpilot-labs/network-labs/tree/main/cisco/retn-ban-leave-an-as) in network-labs
 - [RPKI Outage: Test Your FRR ROV Policy When Invalid BGP Routes Come Back](rpki-outage-rov-policy.md)
