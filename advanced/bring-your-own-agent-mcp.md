@@ -1,4 +1,4 @@
-# Bring Your Own Agent: Drive NetPilot from Claude, Cursor or Your In-House Agent over MCP
+# Bring Your Own Agent: Drive NetPilot from Claude, Grok Build or Your In-House Agent over MCP
 
 Your agent already plans the work. Give it a lab it can build, validate and tear down on demand: connect it to NetPilot's MCP server and send it this.
 
@@ -6,7 +6,7 @@ Your agent already plans the work. Give it a lab it can build, validate and tear
 
 ## The Prompt
 
-Copy this into your own agent (Claude, Cursor, or an in-house agent) once it is connected to NetPilot's MCP server:
+Copy this into your own agent (Claude, Grok Build (formerly Cursor), or an in-house agent) once it is connected to NetPilot's MCP server:
 
 > Using the NetPilot tools, build a three-node lab: an Arista cEOS spine, a Cisco IOL leaf and an FRR router, with point-to-point /31 links, eBGP between all three (AS 65001, 65002 and 65003) and a loopback per device advertised into BGP. Deploy it, wait for the BGP sessions to establish, then run the platform-appropriate BGP summary on each device and return the output. Flag any session that is not Established. Leave the lab running so I can SSH in, and tell me the hostnames and management addresses.
 
@@ -20,7 +20,7 @@ Copy this into your own agent (Claude, Cursor, or an in-house agent) once it is 
 
 ## Concepts Demonstrated
 
-- Bring your own agent: your Claude, Cursor or in-house agent calls NetPilot's MCP tools to design, deploy and validate
+- Bring your own agent: your Claude, Grok Build or in-house agent calls NetPilot's MCP tools to design, deploy and validate
 - MCP-connectable both ways: this is the inbound direction, and NetPilot's own agent connecting to your stack is the outbound one
 - The engineer verifies: every result is reproducible on real NOS CLIs over SSH
 

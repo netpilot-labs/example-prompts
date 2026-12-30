@@ -181,7 +181,7 @@ Cross-vendor bug reproduction, protocol research, scale testing, RFC conformance
 Automation, integration, and complex scenarios.
 
 - [Source-of-Truth Queries: What to Ask an AI Connected to NetBox/Nautobot](advanced/netbox-nautobot-agent-queries.md) ⭐ *(records only, with no lab deployed by default. Labs come from the follow-up prompts.)*
-- [Bring Your Own Agent: Drive NetPilot from Claude, Cursor or Your In-House Agent over MCP](advanced/bring-your-own-agent-mcp.md) ⭐⭐
+- [Bring Your Own Agent: Drive NetPilot from Claude, Grok Build or Your In-House Agent over MCP](advanced/bring-your-own-agent-mcp.md) ⭐⭐
 - [Traffic Generation & Impairment Testing: iperf3 Over a Degraded WAN](advanced/traffic-generation-impairment-testing.md) ⭐⭐
 - [QoS End-to-End Marking and Queuing](advanced/qos-end-to-end-marking.md) ⭐⭐⭐
 - [Multicast PIM Sparse Mode](advanced/multicast-pim-sparse-mode.md) ⭐⭐⭐
