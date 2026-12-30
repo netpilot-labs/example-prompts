@@ -40,7 +40,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Replace one leaf with a Nokia SR Linux to test multi-vendor RoCEv2 interop"
 - "Add a separate management network for out-of-band telemetry"
 
-## Why This Matters in 2026
+## Why This Matters
 
 AI inference and training workloads have made lossless Ethernet a hard requirement. Hyperscalers and enterprises building on-prem AI clusters need fabrics that can sustain RDMA traffic without packet drops. This lab represents the modern foundation.
 

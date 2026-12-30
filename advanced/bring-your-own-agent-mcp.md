@@ -48,7 +48,7 @@ Most MCP servers in networking are connectors into one tool. NetPilot's is a lab
 ## Related Resources
 
 - [NetPilot Integrations: AI agent integration with your network stack](https://www.netpilot.io/integrations)
-- [What Is MCP for Network Engineers? (2026 Guide)](https://www.netpilot.io/blog/what-is-mcp-for-network-engineers)
+- [What Is MCP for Network Engineers? (2027 Guide)](https://www.netpilot.io/blog/what-is-mcp-for-network-engineers)
 - [Model Context Protocol specification](https://modelcontextprotocol.io/)
 - [Related: NetBox Site → Digital Twin Rehearsal](../change-validation/netbox-site-twin-rehearsal.md)
 

@@ -39,7 +39,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Layer SR-MPLS L3VPN on top (combine with [MPLS L3VPN Basic](mpls-l3vpn-basic.md))"
 - "Migrate to SRv6 (IPv6 dataplane) by adding SRv6 SIDs"
 
-## Why This Matters in 2026
+## Why This Matters
 
 Most SP and large enterprise networks are migrating from LDP-based MPLS to Segment Routing. SR is the foundation for next-generation SR-TE, SRv6, and SR-Policy use cases — and it's heavily tested in CCIE Service Provider and JNCIE-SP exams.
 

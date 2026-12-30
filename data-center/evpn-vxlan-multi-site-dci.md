@@ -39,7 +39,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Enable BUM (broadcast, unknown unicast, multicast) suppression on the border gateways"
 - "Add dual border gateways per site for high availability"
 
-## Why This Matters in 2026
+## Why This Matters
 
 Enterprise data center consolidation and cloud-region expansion both require robust DCI. EVPN multi-site is now the dominant design for greenfield deployments, replacing OTV and VPLS. Every hyperscaler and most Fortune 500 data centers run this pattern.
 

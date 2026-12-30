@@ -41,7 +41,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 
 ## Related Resources
 
-- [Best Network Traffic Generators for Lab Testing 2026](https://www.netpilot.io/blog/network-traffic-generator-lab-testing)
+- [Best Network Traffic Generators for Labs (2027)](https://www.netpilot.io/blog/network-traffic-generator-lab-testing)
 - [NetPilot AI Network Testing Lab](https://www.netpilot.io/network-testing-lab)
 - [tc-netem man page](https://man7.org/linux/man-pages/man8/tc-netem.8.html)
 - [Related: QoS End-to-End Marking and Queuing](qos-end-to-end-marking.md)

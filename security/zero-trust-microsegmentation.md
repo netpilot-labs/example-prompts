@@ -41,9 +41,9 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Add a jump host pattern for management access with bastion enforcement"
 - "Add identity-based policies using User-ID (Palo Alto) for user-aware segmentation"
 
-## Why This Matters in 2026
+## Why This Matters
 
-Zero-trust is now a federal mandate (US Executive Order 14028) and an enterprise security baseline. NIST SP 800-207 codifies the principles. CCNP Security 2026 includes zero-trust architecture objectives.
+Zero-trust is now a federal mandate (US Executive Order 14028) and an enterprise security baseline. NIST SP 800-207 codifies the principles. CCNP Security includes zero-trust architecture objectives.
 
 ## Related Resources
 

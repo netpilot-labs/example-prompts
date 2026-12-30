@@ -58,7 +58,7 @@ Reference Ansible collections:
 
 ## Why This Matters
 
-Network automation in 2026 is non-negotiable for any team operating more than ~50 devices. The hardest part of automation isn't writing playbooks — it's having a safe place to test them. This lab gives you exactly that.
+Network automation is non-negotiable for any team operating more than ~50 devices. The hardest part of automation isn't writing playbooks. It's having a safe place to test them. This lab gives you exactly that.
 
 ## Related Resources
 

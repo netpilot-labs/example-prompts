@@ -1,6 +1,6 @@
 # OTV-to-EVPN DCI Migration
 
-Migrate a legacy Cisco OTV-based data center interconnect to modern EVPN-VXLAN multi-site — the urgent 2026 migration scenario driven by DCNM end-of-support.
+Migrate a legacy Cisco OTV-based data center interconnect to modern EVPN-VXLAN multi-site, before Cisco's older data center gear and tools run out of support.
 
 ## The Prompt
 
@@ -40,9 +40,9 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Test a failure mid-migration — what happens if the modern side breaks while legacy is being drained?"
 - "Add per-VLAN migration sequencing to avoid big-bang cutover"
 
-## Why This Is Urgent (2026)
+## Why This Matters
 
-Cisco DCNM reaches end-of-support April 2026. Thousands of enterprises running OTV via DCNM are being forced to migrate. The replacement — EVPN-VXLAN with NDFC or multi-vendor alternatives — requires careful rehearsal. This lab is the rehearsal.
+Cisco ended support for DCNM 11.5 on April 30, 2026, and support for the Nexus 7000 and 7700, where most OTV runs, ends on October 31, 2028. The replacement, EVPN-VXLAN with NDFC or a multi-vendor design, needs careful rehearsal. This lab is the rehearsal.
 
 ## Related Resources
 

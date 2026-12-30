@@ -39,7 +39,7 @@ Copy this into [NetPilot](https://app.netpilot.io):
 - "Shut the R1-R2 link and show IS-IS reroutes the locators while the VPN stays up"
 - "Build the same square in SR-MPLS on Cisco IOL with TI-LFA and an explicit SR-TE policy, then compare the two data planes" (see [Segment Routing MPLS](segment-routing-mpls.md))
 
-## Why This Matters in 2026
+## Why This Matters
 
 5G transport, cloud-native networking, and hyperscaler backbones are converging on SRv6. Carriers deploying 5G need SRv6 for mobility anchor points. Hyperscalers are moving from MPLS to SRv6 to eliminate the MPLS control plane entirely.
 
