@@ -37,14 +37,24 @@ One prompt, five pings a second on each path.
 
 The move took 2 minutes 17 seconds. The way back took 2 minutes 44 seconds and lost nothing that time. All eight checks passed after the move and again after the way back.
 
-Then we repeated the spanning tree step by hand, twelve times each way. Over, 9 tries lost 0 or 1 ping and 3 lost about 4 seconds. Back, 7 lost about a second and 4 lost 11 to 15 seconds. Run that step more than once before you write its number in the plan.
+Then we repeated the last step of the way back, giving the spanning tree root to the old core, twelve times. Three of the twelve still had a VLAN down after a minute. The run had cleared the root priority on the Nexus pair before a better root was in place.
+
+The order that fixed it: make the old core the better root first, then clear the two Nexus lines.
+
+```
+CORE1(config)# spanning-tree vlan 10,20 priority 0
+NX1(config)# no spanning-tree vlan 10,20 priority
+NX2(config)# no spanning-tree vlan 10,20 priority
+```
+
+For that to work, the Nexus pair takes the root with 4096 and 8192 on the way over, not 0 and 4096. Twelve tries of this order lost 0 pings eleven times and 1 ping once. All of this is on lab images and has not been tested on hardware. If your run gives the root back the first way, ask for this order, and repeat the step before you write its number in the plan.
 
 The run also said what to finish before the window: test the HSRP takeover on the real Nexus switches, because the lab image has no HSRP and the gateway address moved to the Nexus VLAN interface instead, and carry over the DHCP relay, access lists and tracking from the old VLAN interfaces.
 
 ## Concepts Demonstrated
 
 - An order of steps for a core swap: spanning tree root, return path, one gateway at a time, then the old links
-- Why the spanning tree root move is the step to announce, not the gateway move
+- Why the spanning tree root move is the step to announce, not the gateway move, and why the new root is made better before the old one is made worse
 - A way back with its own waits: OSPF neighbors full, then HSRP active, before the next step
 - The same checks at three points, so "it works" means the same thing each time
 
