@@ -4,7 +4,7 @@ A leaf-spine fabric with SONiC leaves alongside Cisco and Arista. The integratio
 
 ## The Prompt
 
-Copy this into [NetPilot](https://app.netpilot.io) (SONiC requires enterprise plan with BYOI):
+Copy this into [NetPilot](https://app.netpilot.io) (SONiC is preloaded on every lab VM):
 
 > Build a leaf-spine data center fabric with 2 Arista cEOS spines (spine1, spine2) and 3 leaves: 1 Cisco IOL leaf (leaf1), 1 SONiC-VS leaf (leaf2, BYOI), and 1 Arista cEOS leaf (leaf3). All leaves run eBGP with the spines for the underlay (spines in AS 65000, each leaf in AS 65001-65003). Enable BGP EVPN address family between leaves and spines. Configure VLAN 100 mapped to VNI 10100 on all three leaves with subnet 192.168.100.0/24 and distributed anycast gateway 192.168.100.1 using anycast MAC 0000.0000.1234. Place one host on each leaf. I want to verify: Type-2 EVPN route exchange works across SONiC and commercial vendors, host-to-host reachability between Cisco, SONiC, and Arista leaves, MAC mobility when a host moves between leaves, and BUM replication via ingress replication mode across all three leaves.
 
@@ -12,7 +12,7 @@ Copy this into [NetPilot](https://app.netpilot.io) (SONiC requires enterprise pl
 
 - 2 Arista cEOS spines
 - 1 Cisco IOL leaf
-- 1 SONiC-VS leaf (enterprise BYOI)
+- 1 SONiC-VS leaf (preloaded)
 - 1 Arista cEOS leaf
 - 3 hosts (one per leaf)
 - eBGP underlay + BGP EVPN overlay with consistent anycast gateway
@@ -20,7 +20,7 @@ Copy this into [NetPilot](https://app.netpilot.io) (SONiC requires enterprise pl
 ## Concepts Demonstrated
 
 - SONiC in a real multi-vendor fabric (not SONiC-only)
-- Route-target handling across SONiC explicit RT + commercial vendors' auto-RT
+- Route-target handling: each leaf derives its targets from its own AS number, so one explicit target per VNI goes on every leaf
 - BUM replication mode alignment (ingress replication on all sides)
 - Anycast gateway MAC consistency across vendor boundaries
 - Type-2 EVPN route interop between SONiC and commercial NOSes
@@ -29,11 +29,11 @@ Copy this into [NetPilot](https://app.netpilot.io) (SONiC requires enterprise pl
 
 - Arista cEOS (spines + 1 leaf)
 - Cisco IOL (1 leaf)
-- SONiC-VS (1 leaf, enterprise BYOI)
+- SONiC-VS (1 leaf, preloaded on every lab VM)
 
 ## Difficulty
 
-⭐⭐⭐ Advanced — requires enterprise plan and SONiC familiarity
+⭐⭐⭐ Advanced: SONiC familiarity helps
 
 ## Variations to Try
 
