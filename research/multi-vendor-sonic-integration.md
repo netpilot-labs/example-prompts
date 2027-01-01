@@ -45,7 +45,7 @@ Copy this into [NetPilot](https://app.netpilot.io) (SONiC is preloaded on every 
 
 ## Why This Matters
 
-SONiC production deployments rarely exist in a SONiC-only fabric. They coexist with commercial vendor NOS at spines, aggregation, and for specific service tiers. Integration bugs live at the vendor boundary — route-target mismatches, BUM replication inconsistencies, anycast gateway MAC drift. Physical validation of this interop requires multi-vendor lab hardware, which is expensive and slow to iterate on.
+SONiC production deployments rarely exist in a SONiC-only fabric. They coexist with commercial vendor NOS at spines, aggregation, and for specific service tiers. Integration bugs live at the vendor boundary: route-target mismatches, BUM replication inconsistencies, anycast gateway MAC drift. Physical validation of this interop requires multi-vendor lab hardware, which is expensive and slow to iterate on.
 
 Use cases:
 - **Pre-deployment validation** of SONiC upgrades against the production vendor mix
